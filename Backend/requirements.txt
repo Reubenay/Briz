@@ -1,0 +1,15 @@
+fastapi 
+uvicorn
+dotenv 
+google-genai
+pandas
+fastapi
+uvicorn
+dotenv
+pydantic
+pymysql
+SQLALchemy
+pyJWT
+alembic
+fastapi-cors
+bcrypt
