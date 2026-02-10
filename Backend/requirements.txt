@@ -1,11 +1,8 @@
 fastapi 
 uvicorn
 dotenv 
-google-genai
+# google-genai
 pandas
-fastapi
-uvicorn
-dotenv
 pydantic
 pymysql
 SQLALchemy
@@ -13,3 +10,4 @@ pyJWT
 alembic
 fastapi-cors
 bcrypt
+groq
